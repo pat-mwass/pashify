@@ -1,0 +1,68 @@
+/* General styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: royalblue;
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+header p {
+  margin: 0.5rem 0 0;
+  font-size: 1.2rem;
+  font-style: italic;
+}
+
+/* Sections */
+section {
+  padding: 2rem;
+  text-align: center;
+}
+section h2 {
+  margin-bottom: 1rem;
+  color: royalblue;
+}
+
+/* Project cards */
+.project-card {
+  background: white;
+  margin: 1rem auto;
+  padding: 1rem;
+  max-width: 400px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.project-card h3 {
+  margin-top: 0;
+  color: #444;
+}
+
+/* Contact links */
+a {
+  color: royalblue;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
